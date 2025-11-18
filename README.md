@@ -37,5 +37,5 @@ Sou apaixonado por tecnologia e por entender como sistemas funcionam “por dent
 ---
 
 ## 📫 Como me encontrar
-- **LinkedIn:** *[(Alit Ribeiro)](https://www.linkedin.com/in/alit-ribeiro)*  
+- **LinkedIn:** *[Alit Ribeiro](https://www.linkedin.com/in/alit-ribeiro)*  
 - **Email:** *(caso queira colocar)*  
